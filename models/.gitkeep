@@ -1,0 +1,5 @@
+# AI models will be downloaded here automatically
+# Required models:
+# - RealESRGAN_x4plus.pth (~64MB)
+# - GFPGANv1.4.pth (~332MB)
+# - colorization_release_v2.caffemodel (~123MB)
